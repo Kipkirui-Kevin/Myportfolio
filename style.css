@@ -1,0 +1,87 @@
+{ margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    background: #384678;
+    color: #e2e8f0;
+    line-height: 2.0;
+    padding: 2rem 1.5rem;
+  }
+
+  .wrap { max-width: 900px; margin: 0 auto; }
+
+  /*HEADER */
+  header { text-align: center; padding: 3rem 0 2rem; }
+
+  img{
+    height: 10cm;
+    width: 10cm;
+    text-align: center;
+  }
+
+  h1 { font-size: 2.6rem; letter-spacing: -0.03em; }
+  h1 span { color: #818cf8; }
+
+  .tagline { color: #94a3b8; font-size: 1.1rem; margin-top: 0.5rem; }
+
+  /*BUTTONS*/
+  .actions {
+    display: flex; gap: 0.8rem; justify-content: center;
+    flex-wrap: wrap; margin-top: 1.8rem;
+  }
+
+  .btn {
+    padding: 0.7rem 1.6rem; border-radius: 50px;
+    font-weight: 600; font-size: 0.9rem;
+    text-decoration: none; transition: 0.2s;
+  }
+
+  .btn-solid { background: #6366f1; color: #fff; }
+  .btn-solid:hover { background: #4f46e5; transform: translateY(-2px); }
+
+  .btn-ghost { border: 1px solid #334155; color: #cbd5e1; }
+  .btn-ghost:hover { border-color: #17181c; color: #fff; }
+
+  /*SECTIONS*/
+  section { margin-top: 4rem; }
+
+  h2 {
+    font-size: 1.1rem; text-transform: uppercase;
+    letter-spacing: 0.15em; color: #818cf8;
+    margin-bottom: 1.5rem;
+  }
+
+  /*SKILLS*/
+  .skills { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+  .skill {
+    background: #1e293b; padding: 0.45rem 1rem;
+    border-radius: 8px; font-size: 0.85rem; color: #cbd5e1;
+    border: 1px solid #334155;
+  }
+
+  /*PROJECTS*/
+  .grid { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+  .card {
+    background: #1e293b; padding: 1.6rem;
+    border-radius: 16px; border: 1px solid #334155;
+    transition: 0.25s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    border-color: #818cf8;
+    box-shadow: 0 20px 40px -20px rgba(99, 102, 241, 0.4);
+  }
+
+  .card h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+  .card p { color: #94a3b8; font-size: 0.9rem; }
+
+  /*FOOTER*/
+  footer {
+    text-align: center; margin-top: 4rem; padding-top: 2rem;
+    border-top: 1px solid #1e293b; color: #64748b; font-size: 0.85rem;
+  }
+
+  footer a { color: #818cf8; text-decoration:none; }
